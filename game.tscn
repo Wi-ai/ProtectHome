@@ -1,0 +1,239 @@
+[gd_scene load_steps=6 format=3 uid="uid://c8i0csrp75lla"]
+
+[ext_resource type="PackedScene" uid="uid://cdpnk3ew4otwr" path="res://player/Rob.tscn" id="1_80nbo"]
+[ext_resource type="Texture2D" uid="uid://cyurhf6iwjkot" path="res://variation-a.png" id="1_e2o6t"]
+[ext_resource type="Material" uid="uid://s3ndnvcqqj7s" path="res://level/road.tres" id="2_feb5d"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_feb5d"]
+albedo_color = Color(0.0943263, 0.0767552, 0.068157, 1)
+albedo_texture = ExtResource("1_e2o6t")
+
+[sub_resource type="Environment" id="Environment_fc0e3"]
+background_mode = 1
+background_color = Color(0.579796, 0.850335, 0.998459, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.778404, 0.817032, 0.833483, 1)
+tonemap_mode = 2
+fog_enabled = true
+fog_mode = 1
+fog_light_color = Color(0.759663, 0.857832, 0.983824, 1)
+fog_density = 0.2205
+fog_height = 3.0
+fog_height_density = 0.3
+
+[node name="Game" type="Node3D"]
+
+[node name="Floor" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0696335, -4.901, -0.0461006)
+use_collision = true
+size = Vector3(116, 10, 116)
+material = SubResource("StandardMaterial3D_feb5d")
+
+[node name="Buildings" type="Node" parent="."]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 33.1, 5.1, 32.6)
+use_collision = true
+size = Vector3(5, 10, 5)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.5, 2.6, -41.5)
+use_collision = true
+size = Vector3(4, 5, 4)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14, 5.3, 23)
+use_collision = true
+size = Vector3(10, 10, 10)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 30, 10.3, -18)
+use_collision = true
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 12, 9.7, -34)
+use_collision = true
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 25, 10.3, 34)
+use_collision = true
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 31, 6.3, -29)
+use_collision = true
+
+[node name="CSGBox3D8" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 31, 8.3, -39)
+use_collision = true
+
+[node name="CSGBox3D9" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 19, 10.3, -53)
+use_collision = true
+
+[node name="CSGBox3D10" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 30, 5.3, 20)
+use_collision = true
+
+[node name="CSGBox3D11" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 30, 8.3, 48)
+use_collision = true
+
+[node name="CSGBox3D12" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 13.97, 18.305, 44.005)
+use_collision = true
+size = Vector3(2, 2, 2)
+
+[node name="CSGBox3D13" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 12.97, 13.3025, -18.995)
+use_collision = true
+size = Vector3(2, 1.5, 2)
+
+[node name="CSGBox3D14" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -2.015, 13.3025, -51.593)
+use_collision = true
+size = Vector3(1.5, 1.5, 1.6)
+
+[node name="CSGBox3D15" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -7.015, 8.29999, -36.593)
+use_collision = true
+size = Vector3(1.5, 1, 1.6)
+
+[node name="CSGBox3D16" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -6.224, 18.305, -20.7915)
+use_collision = true
+size = Vector3(1.8, 2, 1.9)
+
+[node name="CSGBox3D17" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -2.224, 18.305, 22.2085)
+use_collision = true
+size = Vector3(1.8, 2, 1.9)
+
+[node name="CSGBox3D18" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -5.224, 16.3065, 40.2085)
+use_collision = true
+size = Vector3(1.8, 1.7, 1.9)
+
+[node name="CSGBox3D19" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -25.821, 18.305, 41.0075)
+use_collision = true
+size = Vector3(1.7, 2, 1.7)
+
+[node name="CSGBox3D20" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -21.821, 15.305, 21.0075)
+use_collision = true
+size = Vector3(1.7, 2, 1.7)
+
+[node name="CSGBox3D21" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -33.821, 19.705, -50.9925)
+use_collision = true
+size = Vector3(1.7, 2, 1.7)
+
+[node name="CSGBox3D22" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -33.015, 19.705, -35.794)
+use_collision = true
+size = Vector3(1.5, 2, 1.4)
+
+[node name="CSGBox3D23" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -31, 17.705, -19.397)
+use_collision = true
+size = Vector3(2, 2, 2)
+
+[node name="CSGBox3D24" type="CSGBox3D" parent="Buildings"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -43, 15.705, 8.603)
+use_collision = true
+size = Vector3(2, 2, 2)
+
+[node name="Road" type="CSGBox3D" parent="."]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 7.059, -1.902, 1.811)
+use_collision = true
+size = Vector3(10.5, 0.001, 3.1)
+material = ExtResource("2_feb5d")
+
+[node name="LeftRoad" type="Node" parent="."]
+
+[node name="Road2" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 22.373, -4.902, 22.618)
+use_collision = true
+size = Vector3(0.9, 0.001, 1.8)
+material = ExtResource("2_feb5d")
+
+[node name="Road3" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 22.373, -4.902, 22.618)
+use_collision = true
+size = Vector3(0.9, 0.001, 1.8)
+material = ExtResource("2_feb5d")
+
+[node name="Road4" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 30.373, -4.902, 27.012)
+use_collision = true
+size = Vector3(0.9, 0.001, 0.7)
+material = ExtResource("2_feb5d")
+
+[node name="Road5" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 13.143, -4.902, 31.814)
+use_collision = true
+size = Vector3(1.9, 0.001, 1)
+material = ExtResource("2_feb5d")
+
+[node name="Road6" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 6.695, -4.902, 21.017)
+use_collision = true
+size = Vector3(0.5, 0.001, 1.7)
+material = ExtResource("2_feb5d")
+
+[node name="Road7" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 14.119, -4.902, 16.223)
+use_collision = true
+size = Vector3(1.3, 0.001, 0.5)
+material = ExtResource("2_feb5d")
+
+[node name="Road8" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, 4.095, -4.902, 45.009)
+use_collision = true
+size = Vector3(0.5, 0.001, 3.2)
+material = ExtResource("2_feb5d")
+
+[node name="Road9" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -15.696, -4.902, 45.009)
+use_collision = true
+size = Vector3(0.8, 0.001, 3.2)
+material = ExtResource("2_feb5d")
+
+[node name="Road10" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, 0, 0, 0, 7.99, -27.786, -4.902, 52.6)
+use_collision = true
+size = Vector3(7.4, 0.001, 1.3)
+material = ExtResource("2_feb5d")
+
+[node name="Road11" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, -3.57628e-07, 0, 0, 7.99, -3.83, -4.902, 31.301)
+use_collision = true
+size = Vector3(2.2, 0.001, 0.4)
+material = ExtResource("2_feb5d")
+
+[node name="Road12" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, -3.57628e-07, 0, 0, 7.99, -12.188, -4.902, 23.583)
+use_collision = true
+size = Vector3(0.8, 0.001, 2.4)
+material = ExtResource("2_feb5d")
+
+[node name="Road13" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, -3.57628e-07, 0, 0, 7.99, -25.039, -4.902, 24.355)
+use_collision = true
+size = Vector3(2.5, 0.001, 2.6)
+material = ExtResource("2_feb5d")
+
+[node name="Road14" type="CSGBox3D" parent="LeftRoad"]
+transform = Transform3D(8.06, 0, 0, 0, 20.01, -3.57628e-07, 0, 0, 7.99, -45.189, -4.902, 32.073)
+use_collision = true
+size = Vector3(3.1, 0.001, 4)
+material = ExtResource("2_feb5d")
+
+[node name="Rob" parent="." instance=ExtResource("1_80nbo")]
+transform = Transform3D(-4.37114e-08, 0, 1, 0, 1, 0, -1, 0, -4.37114e-08, 54, 0.0999999, -3)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+transform = Transform3D(0.0321064, -0.534638, 0.844471, 0.336684, 0.801311, 0.494514, -0.94107, 0.268443, 0.205732, 65.6236, 25.0512, 18.4744)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_fc0e3")
